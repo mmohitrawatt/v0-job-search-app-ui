@@ -543,7 +543,7 @@ export const SEO = {
   title: "JobHackathon — The AI Engineering Hiring Arena | Jobingen",
   description:
     "Build real AI solutions, prove your engineering skills, and get discovered by companies through JobHackathon by Jobingen.",
-  url: "https://ai.jobingen.com/jobhackathon",
+  url: "https://jobingen.com/jobhackathon",
   ogImage: "/jobhackathon-og.png",
 } as const
 

@@ -8,9 +8,10 @@ const nextConfig = {
   },
   async redirects() {
     return [
-      // Root domain -> AI app subdomain (host-scoped, so ai.jobingen.com is unaffected)
+      // Keep JobHackathon and its registration API on the main domain.
+      // Other root-domain routes continue to the AI app.
       {
-        source: '/:path*',
+        source: '/:path((?!jobhackathon(?:/|$)|api/jobhackathon(?:/|$)).*)',
         has: [{ type: 'host', value: '(www\\.)?jobingen\\.com' }],
         destination: 'https://ai.jobingen.com/:path*',
         permanent: false,
